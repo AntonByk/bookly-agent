@@ -17,7 +17,7 @@ evals/evidence-2026-10-03-final.json
 
 It was generated at application commit `9c170cc` (system prompt SHA-256 `12abf950…`), with the Bookly date pinned to 1 October 2026.
 
-On 21 November 2026 the demo data and pinned date were moved forward by 54 days (to 24 November 2026) for a live presentation. Every order date moved by the same amount, so the return window and the delayed-order decision come out the same. The scenario dates in `run_evals.py` were updated to match, but this evidence report was not regenerated.
+On 21 November 2026 the demo data and pinned date were moved forward by 54 days (to 24 November 2026), and on 3 December 2026 by a further 10 days (to 4 December 2026), for a live presentation. Order dates moved together (with one expected delivery nudged off a Sunday), so the return window and the delayed-order decision come out the same. The scenario dates in `run_evals.py` were updated to match, but this evidence report was not regenerated.
 
 Run configuration:
 
